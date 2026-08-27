@@ -1,0 +1,37 @@
+INSTRUCCIONES PARA CREAR EL ARCHIVO EXCEL COMPLETO
+
+El archivo Excel con el modelo de Markowitz se está preparando. 
+
+Para crear manualmente el archivo Excel con macros:
+
+1. CREAR ESTRUCTURA BASE
+   - Abre Excel
+   - Crea 4 hojas: DATOS, ESTADÍSTICAS, OPTIMIZACIÓN, FRONTERA EFICIENTE
+
+2. COPIAR CÓDIGO VBA
+   - Presiona Alt + F11
+   - Insertar > Módulo
+   - Copia el contenido de Codigo_VBA_Markowitz.bas
+   - Pega en el editor
+   - Guarda (Ctrl + S)
+
+3. CREAR BOTONES (OPCIONAL)
+   - En cada hoja, inserta botones de comando
+   - Asigna las macros correspondientes:
+     * "Calcular Estadísticas" → CalcularEstadisticas
+     * "Optimizar Cartera" → OptimizarCartera
+     * "Frontera Eficiente" → GenerarFronteraEficiente
+     * "Ejecutar Todo" → EjecutarModeloCompleto
+
+4. INGRESAR DATOS
+   - En la hoja DATOS:
+     - Columna A: Fechas
+     - Columnas B+: Retornos diarios por activo
+   - Mínimo 252 filas (1 año)
+
+5. EJECUTAR
+   - Alt + F8
+   - Selecciona "EjecutarModeloCompleto"
+   - Click Ejecutar
+
+El archivo estará disponible para descarga en el repositorio.
